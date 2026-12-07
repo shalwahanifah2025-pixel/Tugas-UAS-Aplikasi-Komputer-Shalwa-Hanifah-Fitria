@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title id="page-title">Tugas UAS Aplikasi Komputer</title>
+  <title id="page-title">Tugas-UAS-Aplikom-Shalwa-Hanifah-Fitria — Tugas UAS Aplikasi Komputer</title>
 
   <!-- Load Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -114,14 +114,14 @@
           <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"></path>
         </svg>
         <span id="nav-repo-title" class="font-mono text-sm sm:text-base font-semibold text-gh-accent truncate">
-          Tugas-UAS-Aplikom-[Nama]
+          Tugas-UAS-Aplikom-Shalwa-Hanifah-Fitria
         </span>
         <span class="hidden sm:inline-flex items-center rounded-full border border-gh-border bg-white px-2 py-0.5 text-xs font-medium text-gh-muted">
           GitHub Pages
         </span>
       </div>
 
-      <!-- Quick Controls: Edit Mode Toggle, Export/Copy HTML & Markdown -->
+      <!-- Quick Controls: Edit Mode Toggle, Restore Shalwa Data, Export/Copy HTML & Markdown -->
       <div class="flex flex-wrap items-center gap-2">
         <button
           id="toggle-edit-btn"
@@ -133,6 +133,16 @@
             <path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path>
           </svg>
           <span id="toggle-edit-label">Mode Edit</span>
+        </button>
+
+        <button
+          id="restore-shalwa-btn"
+          type="button"
+          onclick="restoreShalwaData()"
+          class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs sm:text-sm font-medium transition cursor-pointer"
+          title="Kembalikan identitas Shalwa Hanifah Fitria (NIM 25030630028, Matematika B) dan judul Tugas 2–8"
+        >
+          <span>Muat Ulang Data Shalwa</span>
         </button>
 
         <button
@@ -175,7 +185,7 @@
           onclick="resetAllData()"
           class="text-xs font-medium text-red-700 hover:underline px-2 py-1 rounded cursor-pointer"
         >
-          Reset ke Default
+          Reset ke Data Shalwa
         </button>
       </div>
     </div>
@@ -213,15 +223,15 @@
           <div id="identity-view" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div class="border-b sm:border-b-0 sm:border-r border-gh-borderSubtle pb-3 sm:pb-0 sm:pr-4">
               <div class="text-xs uppercase tracking-wider font-semibold text-gh-muted mb-1">Nama Mahasiswa</div>
-              <div id="view-nama" class="text-sm sm:text-base font-semibold text-gh-text">[Nama Mahasiswa]</div>
+              <div id="view-nama" class="text-sm sm:text-base font-semibold text-gh-text">Shalwa Hanifah Fitria</div>
             </div>
             <div class="border-b sm:border-b-0 sm:border-r border-gh-borderSubtle pb-3 sm:pb-0 sm:px-4">
               <div class="text-xs uppercase tracking-wider font-semibold text-gh-muted mb-1">NIM</div>
-              <div id="view-nim" class="font-mono text-sm sm:text-base font-medium text-gh-text">[NIM]</div>
+              <div id="view-nim" class="font-mono text-sm sm:text-base font-medium text-gh-text">25030630028</div>
             </div>
             <div class="sm:pl-4">
               <div class="text-xs uppercase tracking-wider font-semibold text-gh-muted mb-1">Kelas</div>
-              <div id="view-kelas" class="text-sm sm:text-base font-medium text-gh-text">[Kelas]</div>
+              <div id="view-kelas" class="text-sm sm:text-base font-medium text-gh-text">Matematika B</div>
             </div>
           </div>
 
@@ -235,7 +245,8 @@
                 <input
                   id="input-nama"
                   type="text"
-                  placeholder="[Nama Mahasiswa]"
+                  value="Shalwa Hanifah Fitria"
+                  placeholder="Shalwa Hanifah Fitria"
                   oninput="handleIdentityInput()"
                   class="w-full rounded-md border border-gh-border bg-white px-3 py-2 text-sm text-gh-text focus:border-gh-accent focus:outline-none focus:ring-2 focus:ring-gh-accent/20"
                 />
@@ -247,7 +258,8 @@
                 <input
                   id="input-nim"
                   type="text"
-                  placeholder="[NIM]"
+                  value="25030630028"
+                  placeholder="25030630028"
                   oninput="handleIdentityInput()"
                   class="w-full font-mono rounded-md border border-gh-border bg-white px-3 py-2 text-sm text-gh-text focus:border-gh-accent focus:outline-none focus:ring-2 focus:ring-gh-accent/20"
                 />
@@ -259,7 +271,8 @@
                 <input
                   id="input-kelas"
                   type="text"
-                  placeholder="[Kelas]"
+                  value="Matematika B"
+                  placeholder="Matematika B"
                   oninput="handleIdentityInput()"
                   class="w-full rounded-md border border-gh-border bg-white px-3 py-2 text-sm text-gh-text focus:border-gh-accent focus:outline-none focus:ring-2 focus:ring-gh-accent/20"
                 />
@@ -274,7 +287,8 @@
                 <input
                   id="input-base-url"
                   type="url"
-                  placeholder="https://username.github.io/Tugas-UAS-Aplikom-Nama/"
+                  value="https://shalwahanifahfitria.github.io/Tugas-UAS-Aplikom-Shalwa-Hanifah-Fitria/"
+                  placeholder="https://shalwahanifahfitria.github.io/Tugas-UAS-Aplikom-Shalwa-Hanifah-Fitria/"
                   oninput="handleBaseUrlInput()"
                   class="w-full font-mono rounded-md border border-gh-border bg-white px-3 py-1.5 text-xs sm:text-sm text-gh-text focus:border-gh-accent focus:outline-none focus:ring-2 focus:ring-gh-accent/20"
                 />
@@ -341,7 +355,146 @@
         </div>
 
         <div id="tasks-list" class="divide-y divide-gh-borderSubtle">
-          <!-- Populated dynamically via JavaScript -->
+          <!-- Hardcoded initial DOM rows for Tugas 2 - Tugas 8 so they are immediately visible -->
+          <article class="p-4 sm:p-5 hover:bg-gh-subtle/50 transition">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div class="space-y-1 min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-xs font-semibold rounded bg-gh-canvas border border-gh-border px-2 py-0.5 text-gh-text">Tugas 2</span>
+                  <h3 class="text-base font-semibold text-gh-text">Pengenalan EMT</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-gh-muted leading-relaxed">Orientasi antarmuka Euler Math Toolbox, aturan penulisan perintah, deklarasi variabel, dan perhitungan numerik dasar.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 shrink-0">
+                <a href="tugas-2/tugas-2.en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>File EMT</span><span class="font-mono text-[11px] text-gh-accent font-semibold">(.en)</span>
+                </a>
+                <a href="tugas-2/laporan-tugas-2.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>Laporan PDF</span><span class="font-mono text-[11px] text-gh-muted font-semibold">(.pdf)</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4 sm:p-5 hover:bg-gh-subtle/50 transition">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div class="space-y-1 min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-xs font-semibold rounded bg-gh-canvas border border-gh-border px-2 py-0.5 text-gh-text">Tugas 3</span>
+                  <h3 class="text-base font-semibold text-gh-text">EMT Aljabar</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-gh-muted leading-relaxed">Pengolahan ekspresi aljabar simbolik dan numerik, manipulasi polinomial, operasi matriks, sistem persamaan linear, serta penyelesaian persamaan.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 shrink-0">
+                <a href="tugas-3/tugas-3.en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>File EMT</span><span class="font-mono text-[11px] text-gh-accent font-semibold">(.en)</span>
+                </a>
+                <a href="tugas-3/laporan-tugas-3.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>Laporan PDF</span><span class="font-mono text-[11px] text-gh-muted font-semibold">(.pdf)</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4 sm:p-5 hover:bg-gh-subtle/50 transition">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div class="space-y-1 min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-xs font-semibold rounded bg-gh-canvas border border-gh-border px-2 py-0.5 text-gh-text">Tugas 4</span>
+                  <h3 class="text-base font-semibold text-gh-text">EMT Plot 2D</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-gh-muted leading-relaxed">Penggambaran grafik fungsi dua dimensi, kurva parametrik dan koordinat kutub, serta pengaturan gaya garis, label, dan legenda plot.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 shrink-0">
+                <a href="tugas-4/tugas-4.en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>File EMT</span><span class="font-mono text-[11px] text-gh-accent font-semibold">(.en)</span>
+                </a>
+                <a href="tugas-4/laporan-tugas-4.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>Laporan PDF</span><span class="font-mono text-[11px] text-gh-muted font-semibold">(.pdf)</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4 sm:p-5 hover:bg-gh-subtle/50 transition">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div class="space-y-1 min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-xs font-semibold rounded bg-gh-canvas border border-gh-border px-2 py-0.5 text-gh-text">Tugas 5</span>
+                  <h3 class="text-base font-semibold text-gh-text">EMT Geometri</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-gh-muted leading-relaxed">Pemodelan geometri Euclidean dan analitik meliputi titik, garis, sudut, segitiga, lingkaran, serta transformasi geometris di EMT.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 shrink-0">
+                <a href="tugas-5/EMT4Geometri.en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>File EMT</span><span class="font-mono text-[11px] text-gh-accent font-semibold">(.en)</span>
+                </a>
+                <a href="tugas-5/laporan-EMT4Geometri.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>Laporan PDF</span><span class="font-mono text-[11px] text-gh-muted font-semibold">(.pdf)</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4 sm:p-5 hover:bg-gh-subtle/50 transition">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div class="space-y-1 min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-xs font-semibold rounded bg-gh-canvas border border-gh-border px-2 py-0.5 text-gh-text">Tugas 6</span>
+                  <h3 class="text-base font-semibold text-gh-text">EMT Kalkulus</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-gh-muted leading-relaxed">Eksplorasi limit fungsi, turunan, integral tentu maupun tak tentu, deret, serta penerapan kalkulus diferensial dan integral dalam EMT.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 shrink-0">
+                <a href="tugas-6/EMT4Kalkulus.en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>File EMT</span><span class="font-mono text-[11px] text-gh-accent font-semibold">(.en)</span>
+                </a>
+                <a href="tugas-6/laporan-EMT4Kalkulus.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>Laporan PDF</span><span class="font-mono text-[11px] text-gh-muted font-semibold">(.pdf)</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4 sm:p-5 hover:bg-gh-subtle/50 transition">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div class="space-y-1 min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-xs font-semibold rounded bg-gh-canvas border border-gh-border px-2 py-0.5 text-gh-text">Tugas 7</span>
+                  <h3 class="text-base font-semibold text-gh-text">EMT Plot 3D</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-gh-muted leading-relaxed">Visualisasi permukaan tiga dimensi, tampilan wireframe dan shaded, peta kontur/mesh, serta penyesuaian sudut pandang spasial di EMT.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 shrink-0">
+                <a href="tugas-7/EMT4Plot3D.en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>File EMT</span><span class="font-mono text-[11px] text-gh-accent font-semibold">(.en)</span>
+                </a>
+                <a href="tugas-7/laporan-EMT4Plot3D.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>Laporan PDF</span><span class="font-mono text-[11px] text-gh-muted font-semibold">(.pdf)</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="p-4 sm:p-5 hover:bg-gh-subtle/50 transition">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div class="space-y-1 min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-xs font-semibold rounded bg-gh-canvas border border-gh-border px-2 py-0.5 text-gh-text">Tugas 8</span>
+                  <h3 class="text-base font-semibold text-gh-text">EMT Statistika</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-gh-muted leading-relaxed">Analisis statistika deskriptif, sebaran peluang, eksplorasi data, regresi dan pengujian hipotesis, dilengkapi berkas dataset pendukung (.csv).</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 shrink-0">
+                <a href="tugas-8/tugas-8-statistika.en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>File EMT</span><span class="font-mono text-[11px] text-gh-accent font-semibold">(.en)</span>
+                </a>
+                <a href="tugas-8/dataset-statistika.csv" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-md border border-gh-border bg-white hover:bg-gh-canvas text-gh-text px-3 py-1.5 text-xs font-medium transition">
+                  <span>Dataset</span><span class="font-mono text-[11px] text-gh-muted font-semibold">(.csv)</span>
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
 
         <div id="tasks-empty-state" class="hidden p-8 text-center">
@@ -510,7 +663,7 @@
         <span>Praktikum Euler Math Toolbox (EMT)</span>
       </div>
       <div class="font-mono text-[11px]" id="footer-repo-slug">
-        Tugas-UAS-Aplikom-[Nama]
+        Tugas-UAS-Aplikom-Shalwa-Hanifah-Fitria
       </div>
     </div>
   </footer>
@@ -569,7 +722,7 @@
 
   <!-- Application Logic -->
   <script>
-    const STORAGE_KEY = 'tugas_uas_aplikom_emt_v2';
+    const STORAGE_KEY = 'tugas_uas_aplikom_shalwa_25030630028_v3';
 
     // Default data structure for Shalwa Hanifah Fitria (Tugas 2 - Tugas 8)
     const DEFAULT_STATE = {
@@ -577,7 +730,7 @@
         nama: 'Shalwa Hanifah Fitria',
         nim: '25030630028',
         kelas: 'Matematika B',
-        baseUrl: ''
+        baseUrl: 'https://shalwahanifahfitria.github.io/Tugas-UAS-Aplikom-Shalwa-Hanifah-Fitria/'
       },
       tasks: [
         {
@@ -644,67 +797,73 @@
           secondaryUrl: 'tugas-8/dataset-statistika.csv'
         }
       ],
-      support: {
-        texUrl: 'sumber/laporan-uas-aplikom.tex',
-        mdUrl: 'README.md',
-        zipUrl: 'arsip/plot-emt.zip'
-      }
-    };
-
-    let state = loadState();
-    let isEditMode = false;
-    let currentExportFormat = 'markdown';
-    let toastTimeout = null;
-
-    // Safely load persisted state from localStorage
+    // Safely load persisted state from localStorage while enforcing Shalwa's defaults if empty/placeholder
     function loadState() {
+      const fallback = JSON.parse(JSON.stringify(DEFAULT_STATE));
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return structuredClone(DEFAULT_STATE);
+        if (!raw) return fallback;
         const parsed = JSON.parse(raw);
-        const mergedIdentity = { ...DEFAULT_STATE.identity, ...(parsed.identity || {}) };
-        if (!mergedIdentity.nama || mergedIdentity.nama === '[Nama Mahasiswa]') {
-          mergedIdentity.nama = DEFAULT_STATE.identity.nama;
-        }
-        if (!mergedIdentity.nim || mergedIdentity.nim === '[NIM]') {
-          mergedIdentity.nim = DEFAULT_STATE.identity.nim;
-        }
-        if (!mergedIdentity.kelas || mergedIdentity.kelas === '[Kelas]') {
-          mergedIdentity.kelas = DEFAULT_STATE.identity.kelas;
-        }
 
-        const mergedTasks = Array.isArray(parsed.tasks) && parsed.tasks.length > 0
-          ? parsed.tasks.map((t, idx) => {
-              const defTask = DEFAULT_STATE.tasks[idx] || {};
-              const task = { ...defTask, ...t };
-              if (!task.title || /^\[Judul Tugas \d+\]$/.test(task.title)) {
-                task.title = defTask.title;
-              }
-              if (!task.description && defTask.description) {
-                task.description = defTask.description;
-              }
-              return task;
-            })
-          : structuredClone(DEFAULT_STATE.tasks);
+        const rawIdentity = parsed.identity || {};
+        const mergedIdentity = {
+          nama: String(rawIdentity.nama || '').trim() && String(rawIdentity.nama || '').trim() !== '[Nama Mahasiswa]'
+            ? String(rawIdentity.nama).trim()
+            : fallback.identity.nama,
+          nim: String(rawIdentity.nim || '').trim() && String(rawIdentity.nim || '').trim() !== '[NIM]'
+            ? String(rawIdentity.nim).trim()
+            : fallback.identity.nim,
+          kelas: String(rawIdentity.kelas || '').trim() && String(rawIdentity.kelas || '').trim() !== '[Kelas]'
+            ? String(rawIdentity.kelas).trim()
+            : fallback.identity.kelas,
+          baseUrl: String(rawIdentity.baseUrl || '').trim() || fallback.identity.baseUrl
+        };
+
+        const rawTasks = Array.isArray(parsed.tasks) ? parsed.tasks : [];
+        const mergedTasks = fallback.tasks.map((defTask, idx) => {
+          const savedTask = rawTasks.find((item) => item && item.id === defTask.id) || rawTasks[idx] || {};
+          const cleanTitle = String(savedTask.title || '').trim();
+          const cleanDesc = String(savedTask.description || '').trim();
+          return {
+            ...defTask,
+            title: cleanTitle && !/^\[Judul Tugas \d+\]$/.test(cleanTitle) ? cleanTitle : defTask.title,
+            description: cleanDesc || defTask.description,
+            enUrl: String(savedTask.enUrl || '').trim() || defTask.enUrl,
+            secondaryUrl: String(savedTask.secondaryUrl || '').trim() || defTask.secondaryUrl
+          };
+        });
+
+        const rawSupport = parsed.support || {};
+        const mergedSupport = {
+          texUrl: String(rawSupport.texUrl || '').trim() || fallback.support.texUrl,
+          mdUrl: String(rawSupport.mdUrl || '').trim() || fallback.support.mdUrl,
+          zipUrl: String(rawSupport.zipUrl || '').trim() || fallback.support.zipUrl
+        };
 
         return {
           identity: mergedIdentity,
           tasks: mergedTasks,
-          support: { ...DEFAULT_STATE.support, ...(parsed.support || {}) }
+          support: mergedSupport
         };
       } catch (err) {
-        console.warn('Gagal memuat data dari localStorage, menggunakan default:', err);
-        return structuredClone(DEFAULT_STATE);
+        console.warn('Gagal memuat data dari localStorage, menggunakan data Shalwa:', err);
+        return fallback;
       }
     }
+    // Restore Shalwa's default identity and assignment titles with one click
+    function restoreShalwaData() {
+      state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+      saveState();
+      renderIdentity();
+      renderTasks();
+      renderSupport();
+      showToast('Data Shalwa Hanifah Fitria (25030630028) & Tugas 2–8 dimuat ulang');
+    }
 
-    // Persist state to localStorage
-    function saveState() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch (err) {
-        console.warn('Gagal menyimpan ke localStorage:', err);
-      }
+    // Reset all customizations back to Shalwa's defaults
+    function resetAllData() {
+      restoreShalwaData();
+    }
     }
 
     // Show non-blocking notification toast
