@@ -195,7 +195,7 @@
             Euler Math Toolbox (EMT)
           </span>
           <span class="rounded-md bg-gh-successBg border border-gh-success/30 text-gh-success px-2 py-1 font-medium">
-            Portal UAS Praktikum
+            Arsip UAS Praktikum
           </span>
         </div>
 
@@ -204,7 +204,7 @@
         </h1>
 
         <p class="text-sm sm:text-base text-gh-muted max-w-3xl leading-relaxed">
-          Halaman dokumentasi dan pengumpulan arsip praktikum Aplikasi Komputer menggunakan <strong class="text-gh-text font-medium">Euler Math Toolbox (EMT)</strong>. Berisi catatan notebook (<code class="font-mono text-xs bg-gh-subtle border border-gh-borderSubtle px-1.5 py-0.5 rounded">.en</code>), laporan hasil praktikum (<code class="font-mono text-xs bg-gh-subtle border border-gh-borderSubtle px-1.5 py-0.5 rounded">.pdf</code>), dataset pendukung, serta berkas sumber dan arsip visualisasi plot.
+          Kumpulan portofolio praktikum mata kuliah Aplikasi Komputer berbasis <strong class="text-gh-text font-medium">Euler Math Toolbox (EMT)</strong>. Seluruh topik tersusun mulai dari penguasaan lingkungan komputasi, aljabar, visualisasi grafik dua dan tiga dimensi, geometri, kalkulus, hingga pengolahan data statistika melalui skrip notebook (<code class="font-mono text-xs bg-gh-subtle border border-gh-borderSubtle px-1.5 py-0.5 rounded">.en</code>), dokumen laporan (<code class="font-mono text-xs bg-gh-subtle border border-gh-borderSubtle px-1.5 py-0.5 rounded">.pdf</code>), dan tabel data (<code class="font-mono text-xs bg-gh-subtle border border-gh-borderSubtle px-1.5 py-0.5 rounded">.csv</code>).
         </p>
 
         <!-- Student Identity Card (View & Edit Modes) -->
@@ -302,7 +302,7 @@
             Daftar Tugas Praktikum (Tugas 2 – Tugas 8)
           </h2>
           <p class="text-sm text-gh-muted leading-relaxed">
-            Setiap entri berikut memuat berkas lembar kerja <strong class="text-gh-text font-medium">Euler Math Toolbox (<span class="font-mono text-xs">.en</span>)</strong> beserta <strong class="text-gh-text font-medium">Laporan PDF (<span class="font-mono text-xs">.pdf</span>)</strong> atau <strong class="text-gh-text font-medium">Dataset (<span class="font-mono text-xs">.csv</span>)</strong> untuk Tugas 8. Gunakan kolom pencarian untuk menyaring topik atau aktifkan <em class="italic">Mode Edit</em> untuk menyesuaikan judul dan tautan.
+            Tiap modul praktikum memuat berkas notebook <strong class="text-gh-text font-medium">Euler Math Toolbox (<span class="font-mono text-xs">.en</span>)</strong> yang dipasangkan dengan <strong class="text-gh-text font-medium">Laporan PDF (<span class="font-mono text-xs">.pdf</span>)</strong> atau <strong class="text-gh-text font-medium">Dataset (<span class="font-mono text-xs">.csv</span>)</strong> pada modul statistika. Gunakan fitur pencarian untuk memfilter topik tertentu atau klik <em class="italic">Mode Edit</em> untuk memperbarui judul maupun tautan berkas.
           </p>
         </div>
 
@@ -357,14 +357,14 @@
       </div>
     </section>
 
-    <!-- 4. Section: File Pendukung Lainnya -->
+    <!-- 4. Section: Berkas Tambahan & Arsip -->
     <section aria-labelledby="support-heading" class="space-y-4">
       <div class="space-y-1">
         <h2 id="support-heading" class="font-serif text-2xl sm:text-[1.7rem] font-semibold text-gh-text">
-          File Pendukung Lainnya
+          Berkas Tambahan &amp; Arsip
         </h2>
         <p class="text-sm text-gh-muted">
-          Berkas naskah sumber dokumen, dokumentasi repositori utama, serta arsip gambar hasil plot Euler Math Toolbox.
+          Naskah sumber penyusunan laporan, ringkasan dokumentasi repositori, serta paket arsip gambar hasil visualisasi EMT.
         </p>
       </div>
 
@@ -374,7 +374,7 @@
           <div class="space-y-2.5">
             <div class="flex items-center justify-between gap-2">
               <h3 class="text-base font-semibold text-gh-text">
-                Sumber LaTeX (.tex) &amp; Markdown (.md)
+                Naskah LaTeX (.tex) &amp; Catatan Markdown (.md)
               </h3>
               <div class="flex items-center gap-1.5">
                 <span class="ext-badge">.tex</span>
@@ -382,7 +382,7 @@
               </div>
             </div>
             <p class="text-sm text-gh-muted leading-relaxed">
-              Tersedia di repositori utama untuk penyusunan laporan akademik, catatan ringkas, dan dokumentasi <code class="font-mono text-xs bg-gh-subtle border border-gh-borderSubtle px-1 py-0.5 rounded">README.md</code>.
+              Disimpan pada direktori repositori sebagai bahan kompilasi dokumen ilmiah <code class="font-mono text-xs bg-gh-subtle border border-gh-borderSubtle px-1 py-0.5 rounded">.tex</code> dan panduan navigasi proyek pada <code class="font-mono text-xs bg-gh-subtle border border-gh-borderSubtle px-1 py-0.5 rounded">README.md</code>.
             </p>
 
             <!-- View links -->
@@ -449,12 +449,12 @@
           <div class="space-y-2.5">
             <div class="flex items-center justify-between gap-2">
               <h3 class="text-base font-semibold text-gh-text">
-                Arsip Gambar Plot EMT (.zip)
+                Paket Visualisasi Plot EMT (.zip)
               </h3>
               <span class="ext-badge">.zip</span>
             </div>
             <p class="text-sm text-gh-muted leading-relaxed">
-              Paket unduhan terkompresi berisi kumpulan citra grafik 2D, geometri, kalkulus, dan visualisasi permukaan 3D yang dihasilkan dari Euler Math Toolbox.
+              Arsip terkompresi yang menghimpun hasil ekspor grafik dua dimensi, konstruksi geometris, kurva kalkulus, dan render permukaan tiga dimensi dari sesi praktikum EMT.
             </p>
 
             <!-- View download button -->
@@ -505,9 +505,9 @@
   <footer class="border-t border-gh-border bg-gh-subtle mt-12">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gh-muted">
       <div class="flex flex-wrap items-center gap-2">
-        <span class="font-semibold text-gh-text">Tugas UAS Aplikasi Komputer</span>
+        <span class="font-semibold text-gh-text">Portofolio UAS Aplikasi Komputer</span>
         <span>·</span>
-        <span>Euler Math Toolbox (EMT)</span>
+        <span>Praktikum Euler Math Toolbox (EMT)</span>
       </div>
       <div class="font-mono text-[11px]" id="footer-repo-slug">
         Tugas-UAS-Aplikom-[Nama]
@@ -569,22 +569,22 @@
 
   <!-- Application Logic -->
   <script>
-    const STORAGE_KEY = 'tugas_uas_aplikom_emt_v1';
+    const STORAGE_KEY = 'tugas_uas_aplikom_emt_v2';
 
-    // Default data structure modeled after EMT practicum repository (Tugas 2 - Tugas 8)
+    // Default data structure for Shalwa Hanifah Fitria (Tugas 2 - Tugas 8)
     const DEFAULT_STATE = {
       identity: {
-        nama: '[Nama Mahasiswa]',
-        nim: '[NIM]',
-        kelas: '[Kelas]',
+        nama: 'Shalwa Hanifah Fitria',
+        nim: '25030630028',
+        kelas: 'Matematika B',
         baseUrl: ''
       },
       tasks: [
         {
           id: 'tugas-2',
           number: 'Tugas 2',
-          title: '[Judul Tugas 2]',
-          description: 'Lembar kerja dasar Euler Math Toolbox (EMT) dan laporan praktikum.',
+          title: 'Pengenalan EMT',
+          description: 'Orientasi antarmuka Euler Math Toolbox, aturan penulisan perintah, deklarasi variabel, dan perhitungan numerik dasar.',
           primaryType: 'pdf', // 'pdf' or 'csv'
           enUrl: 'tugas-2/tugas-2.en',
           secondaryUrl: 'tugas-2/laporan-tugas-2.pdf'
@@ -592,8 +592,8 @@
         {
           id: 'tugas-3',
           number: 'Tugas 3',
-          title: '[Judul Tugas 3]',
-          description: 'Komputasi numerik dan ekspresi matematis pada lembar kerja EMT.',
+          title: 'EMT Aljabar',
+          description: 'Pengolahan ekspresi aljabar simbolik dan numerik, manipulasi polinomial, operasi matriks, sistem persamaan linear, serta penyelesaian persamaan.',
           primaryType: 'pdf',
           enUrl: 'tugas-3/tugas-3.en',
           secondaryUrl: 'tugas-3/laporan-tugas-3.pdf'
@@ -601,8 +601,8 @@
         {
           id: 'tugas-4',
           number: 'Tugas 4',
-          title: '[Judul Tugas 4]',
-          description: 'Pemrograman skrip, fungsi, dan visualisasi grafik menggunakan EMT.',
+          title: 'EMT Plot 2D',
+          description: 'Penggambaran grafik fungsi dua dimensi, kurva parametrik dan koordinat kutub, serta pengaturan gaya garis, label, dan legenda plot.',
           primaryType: 'pdf',
           enUrl: 'tugas-4/tugas-4.en',
           secondaryUrl: 'tugas-4/laporan-tugas-4.pdf'
@@ -610,8 +610,8 @@
         {
           id: 'tugas-5',
           number: 'Tugas 5',
-          title: 'Geometri (EMT4Geometri)',
-          description: 'Konstruksi objek geometris, titik, garis, lingkaran, dan analisis spasial di EMT.',
+          title: 'EMT Geometri',
+          description: 'Pemodelan geometri Euclidean dan analitik meliputi titik, garis, sudut, segitiga, lingkaran, serta transformasi geometris di EMT.',
           primaryType: 'pdf',
           enUrl: 'tugas-5/EMT4Geometri.en',
           secondaryUrl: 'tugas-5/laporan-EMT4Geometri.pdf'
@@ -619,8 +619,8 @@
         {
           id: 'tugas-6',
           number: 'Tugas 6',
-          title: 'Kalkulus (EMT4Kalkulus)',
-          description: 'Limit, turunan, integral tentu/tak tentu, dan persamaan diferensial di EMT.',
+          title: 'EMT Kalkulus',
+          description: 'Eksplorasi limit fungsi, turunan, integral tentu maupun tak tentu, deret, serta penerapan kalkulus diferensial dan integral dalam EMT.',
           primaryType: 'pdf',
           enUrl: 'tugas-6/EMT4Kalkulus.en',
           secondaryUrl: 'tugas-6/laporan-EMT4Kalkulus.pdf'
@@ -628,8 +628,8 @@
         {
           id: 'tugas-7',
           number: 'Tugas 7',
-          title: 'Plot 3D (EMT4Plot3D)',
-          description: 'Permukaan tiga dimensi, kurva ruang, kontur, dan pencahayaan plot 3D di EMT.',
+          title: 'EMT Plot 3D',
+          description: 'Visualisasi permukaan tiga dimensi, tampilan wireframe dan shaded, peta kontur/mesh, serta penyesuaian sudut pandang spasial di EMT.',
           primaryType: 'pdf',
           enUrl: 'tugas-7/EMT4Plot3D.en',
           secondaryUrl: 'tugas-7/laporan-EMT4Plot3D.pdf'
@@ -637,11 +637,11 @@
         {
           id: 'tugas-8',
           number: 'Tugas 8',
-          title: 'Tugas Akhir & Data',
-          description: 'Studi kasus komputasi matematika terpadu beserta berkas dataset pendukung (.csv).',
+          title: 'EMT Statistika',
+          description: 'Analisis statistika deskriptif, sebaran peluang, eksplorasi data, regresi dan pengujian hipotesis, dilengkapi berkas dataset pendukung (.csv).',
           primaryType: 'csv',
-          enUrl: 'tugas-8/tugas-akhir.en',
-          secondaryUrl: 'tugas-8/dataset-tugas-8.csv'
+          enUrl: 'tugas-8/tugas-8-statistika.en',
+          secondaryUrl: 'tugas-8/dataset-statistika.csv'
         }
       ],
       support: {
@@ -662,11 +662,34 @@
         const raw = localStorage.getItem(STORAGE_KEY);
         if (!raw) return structuredClone(DEFAULT_STATE);
         const parsed = JSON.parse(raw);
+        const mergedIdentity = { ...DEFAULT_STATE.identity, ...(parsed.identity || {}) };
+        if (!mergedIdentity.nama || mergedIdentity.nama === '[Nama Mahasiswa]') {
+          mergedIdentity.nama = DEFAULT_STATE.identity.nama;
+        }
+        if (!mergedIdentity.nim || mergedIdentity.nim === '[NIM]') {
+          mergedIdentity.nim = DEFAULT_STATE.identity.nim;
+        }
+        if (!mergedIdentity.kelas || mergedIdentity.kelas === '[Kelas]') {
+          mergedIdentity.kelas = DEFAULT_STATE.identity.kelas;
+        }
+
+        const mergedTasks = Array.isArray(parsed.tasks) && parsed.tasks.length > 0
+          ? parsed.tasks.map((t, idx) => {
+              const defTask = DEFAULT_STATE.tasks[idx] || {};
+              const task = { ...defTask, ...t };
+              if (!task.title || /^\[Judul Tugas \d+\]$/.test(task.title)) {
+                task.title = defTask.title;
+              }
+              if (!task.description && defTask.description) {
+                task.description = defTask.description;
+              }
+              return task;
+            })
+          : structuredClone(DEFAULT_STATE.tasks);
+
         return {
-          identity: { ...DEFAULT_STATE.identity, ...(parsed.identity || {}) },
-          tasks: Array.isArray(parsed.tasks) && parsed.tasks.length > 0
-            ? parsed.tasks.map((t, idx) => ({ ...DEFAULT_STATE.tasks[idx], ...t }))
-            : structuredClone(DEFAULT_STATE.tasks),
+          identity: mergedIdentity,
+          tasks: mergedTasks,
           support: { ...DEFAULT_STATE.support, ...(parsed.support || {}) }
         };
       } catch (err) {
@@ -1115,14 +1138,14 @@
         '',
         '## Daftar Tugas Praktikum (Tugas 2 – Tugas 8)',
         '',
-        'Kumpulan lembar kerja Euler Math Toolbox (EMT), laporan PDF, dan dataset pendukung:',
+        'Ringkasan modul praktikum Euler Math Toolbox (EMT), laporan PDF, dan dataset pendukung:',
         '',
         taskLines,
         '',
-        '## File Pendukung Lainnya',
+        '## Berkas Tambahan & Arsip',
         '',
-        `- **Sumber LaTeX (.tex) & Markdown (.md):** [Sumber LaTeX](${state.support.texUrl}) | [Markdown](${state.support.mdUrl})`,
-        `- **Arsip Gambar Plot EMT (.zip):** [Unduh Arsip Plot EMT (.zip)](${state.support.zipUrl})`,
+        `- **Naskah LaTeX (.tex) & Catatan Markdown (.md):** [Naskah LaTeX](${state.support.texUrl}) | [Catatan Markdown](${state.support.mdUrl})`,
+        `- **Paket Visualisasi Plot EMT (.zip):** [Unduh Paket Visualisasi Plot EMT (.zip)](${state.support.zipUrl})`,
         ''
       ].join('\n');
     }
